@@ -15,7 +15,7 @@ pub fn create_cache_dir() -> Result<PathBuf, String> {
             return Err(String::from("No cache directory found"));
         }
     };
-    let full_path: PathBuf = [cache_dir, PathBuf::from("compressorx")].iter().collect();
+    let full_path: PathBuf = [cache_dir, PathBuf::from("Compressorx")].iter().collect();
     if !full_path.is_dir() {
         if let Err(err) = fs::create_dir(&full_path) {
             return Err(err.to_string());
